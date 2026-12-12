@@ -62,7 +62,7 @@ cd cve-search
 python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
-./sbin/db_updater.py -f # It took me > 8 hours to run on my somewhat beefy virtual machine
+./sbin/db_updater.py -f # It took > 8 hours 
 ```
 
 Before you start using it the next time, make sure to run `source venv/bin/activate`. To test it, I ran the search from the book and sat in amazement when it loaded.
