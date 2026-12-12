@@ -3,13 +3,11 @@ layout: post
 title: Practical Vulnerability Management
 ---
 
-# Building a Home Lab For Vulnerability Testing
-
-s what normally happens after going to GrrCon, I get inspired to do some crazy project. Now the last year I have spent it in Microsoft Azure Land due to work obligations. While it hasn't been a waste (I did learn a lot), I needed something to take my mind off stuff. Recently I've been thinking about vulnerability management (again, Grrcon is inspiring) and I picked up [this fun book](https://www.amazon.com/dp/1593279884?ref=ppx_yo2ov_dt_b_fed_asin_title).
+As what normally happens after going to GrrCon, I get inspired to do some crazy project. Now the last year I have spent it in Microsoft Azure Land due to work obligations. While it hasn't been a waste (I did learn a lot), I needed something to take my mind off stuff. Recently I've been thinking about vulnerability management (again, Grrcon is inspiring) and I picked up [this fun book](https://www.amazon.com/dp/1593279884?ref=ppx_yo2ov_dt_b_fed_asin_title).
 
 Now I have gone through the vulnerability items on TryHackMe and Hack the Box, but considering I now have a system with enough ram to go crazy on virtual machines, thought I would build my own small lab to try out the concepts in this book, along with a few other sources on the topic. The book doesn't really have you setup targets, so I added in an Active Directory Server and Metasploitable 2 to give it something to chew on.
 
-# What Is The End Result
+## What Is The End Result
 
 By the end of this, I should have 4 virtual machines.
 
