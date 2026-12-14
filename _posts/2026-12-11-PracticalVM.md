@@ -48,6 +48,8 @@ sudo apt install redis
 sudo apt install gsad gvm
 sudo gvm-setup
 sudo gvm-check-setup
+sudo systemctl enable gvmd
+sudo systemctl enable gsad
 ```
 
 Keep in mind, the web site should be `https://127.0.0.1:9392` Honestly building the environment was easier and less time-consuming
